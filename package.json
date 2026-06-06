@@ -1,0 +1,10 @@
+{
+  "name": "globaltournaments-frontend",
+  "version": "1.0.0",
+  "description": "GlobalTournaments Frontend Web App",
+  "private": true,
+  "scripts": {
+    "serve": "http-server . -p 3000 -c-1",
+    "build": "echo 'No build step needed for vanilla JS'"
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalTournaments</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- HEADER -->
+        <div class="header">
+            <div class="user-info">
+                <img id="userPhoto" src="https://via.placeholder.com/50" alt="User" class="user-photo">
+                <div class="user-details">
+                    <div id="userNickname" class="user-nickname">Loading...</div>
+                    <div id="userUsername" class="user-username">@loading</div>
+                </div>
+            </div>
+            <button class="notification-btn" id="notificationBtn">
+                🔔
+                <span class="notification-badge" id="notificationBadge" style="display: none;">1</span>
+            </button>
+        </div>
+
+        <!-- NOTIFICATION PANEL (Hidden by default) -->
+        <div class="notification-panel" id="notificationPanel" style="display: none;">
+            <div class="notification-content">
+                <h3>Turnir Bildirishlari</h3>
+                <div id="notificationList" class="notification-list">
+                    <!-- Notifications will be loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+            <!-- SECTION 1: Carousel -->
+            <section class="carousel-section">
+                <div class="carousel">
+                    <div class="carousel-container">
+                        <div id="carouselTrack" class="carousel-track">
+                            <!-- Images will be loaded here -->
+                        </div>
+                    </div>
+                    <div class="carousel-indicators" id="carouselIndicators"></div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: Tournament Listings -->
+            <section class="tournaments-section">
+                <h2>🏆 Top Turnirlar</h2>
+                <div class="tournaments-list" id="tournamentsList">
+                    <!-- Tournaments will be loaded here -->
+                </div>
+            </section>
+        </div>
+
+        <!-- BOTTOM NAVIGATION -->
+        <div class="bottom-nav">
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-page="home">
+                    <svg class="nav-icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                    <span>Bosh</span>
+                </a>
+                <a href="#" class="nav-item" data-page="tournaments">
+                    <svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>
+                    <span>Turnirlar</span>
+                </a>
+                <a href="#" class="nav-item" data-page="rating">
+                    <svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>Reting</span>
+                </a>
+                <a href="#" class="nav-item" data-page="agency">
+                    <svg class="nav-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+                    <span>Agentlik</span>
+                </a>
+                <a href="#" class="nav-item" data-page="profile">
+                    <svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    <span>Profil</span>
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
